@@ -8,5 +8,10 @@
 ### Donc 3 entités distinctes :
 
 - Un moteur graphique
+
+[On "jerky" motion, probleme de la version pre-developpement](http://higherorderfun.com/blog/2012/05/20/the-guide-to-implementing-2d-platformers/)
+
+
 - Un moteur "de jeu"
 - Un moteur son
+- Un moteur physique (le gros du calcul mathématique/algorithmie pure et dur : mouvement, gravité, lumière (si dynamique).
