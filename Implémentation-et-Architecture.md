@@ -11,6 +11,8 @@
 
 [On "jerky" motion, probleme de la version pre-developpement](http://higherorderfun.com/blog/2012/05/20/the-guide-to-implementing-2d-platformers/)
 
+[www.sdltutorials.com](http://www.sdltutorials.com/sdl-maps)
+
 
 - Un moteur "de jeu"
 - Un moteur son
