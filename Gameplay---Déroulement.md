@@ -1,4 +1,4 @@
-# Contrôles de bases ( A compléter avec les armes et compétences définies ultérieurement )
+__# Contrôles de bases ( A compléter avec les armes et compétences définies ultérieurement )
 
 - Utilisation d'une manette 360
 - Joystick gauche = Déplacements horizontaux
@@ -91,9 +91,9 @@ Cinématique d'intro ( en attente de storyboard ) :
 ## Prologue
 
 **Reste à faire/définir**
-- Vitesse des projectiles
+- Vitesse des projectile
 - Schémas des patterns des ennemis, notamment du boss
-- Schémas des hitbox
+- Schémas des hitbox = Hit box viendront avec le sprite, on les definira au pixel près
 - Map détaillée
 
 **TUTO**
