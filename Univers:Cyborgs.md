@@ -5,10 +5,14 @@ Ils deviennent plus ou moins esclaves de sa volontée et à elle a à terme un c
 
 Les premiers a avoir été reliés ont eu pour mission de relier le maximum d'humains.
 Même les récemment décédés, si les tissus étaient encore viables, pouvaient être exploités pour en faire de zombies/machines.
-Les Cyborgs sont au nombre de 56... Avant d'arriver sur la Lune.
+Les Cyborgs sont au nombre de 56.
 
 
 Ils ont pour but de se répandre. LEA-4500 est vraiment une pute.
+25 arrivent sur la Lune à bord du vaisseau de Saturn-XIV.
+Cependant le module d'exploration (qui est capable d'accueillir l'équipage complet et de réentrer dans l'atmosphère terrestre) a disparu et les Cyborgs disent ne pas se souvenir.
+
+Ou sont les 31 autres ?!
 
 
 (LEA-4500 pour HAL-9000 hein :) )
